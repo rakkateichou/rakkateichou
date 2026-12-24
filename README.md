@@ -1,23 +1,20 @@
 ### Hi there 👋
 
-- 🔭 I am a computer science student at the University of Western Australia.
-- 🌱 I take a great interest in machine learning, AI, data science.
-- ⚡ Specialize in such technologies as Flutter, Android, IOS, React.
-- 🤔 Also curious about Docker, Node.js, Golang.
+- 🎓 Bachelor of Science in Computer Science and Data Science, University of Western Australia (2026).
+- 📱 I mostly build Android apps in Kotlin, plus bots, userscripts and self-hosted media tools in Python, JavaScript and Go.
+- 🌱 Interested in machine learning, AI and data science.
 - 🌐 Website: https://rkde.su
 
+#### Things I've built
 
-<!--
-**rakkateichou/rakkateichou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- [retro-store](https://github.com/rakkateichou/retro-store) – a two-screen 3D game store and ROM library for the AYN Thor handheld, started from [milou](https://github.com/santiifm/milou) (Kotlin)
+- [subsonicbot](https://github.com/rakkateichou/subsonicbot) – a Telegram inline bot that shares what you're playing on a Subsonic/Navidrome server (Python)
+- [gowo.io-plus](https://github.com/rakkateichou/gowo.io-plus) – a userscript that improves Gowo.io watch rooms (JavaScript)
+- [navidrome-userscript](https://github.com/rakkateichou/navidrome-userscript) – adds YouTube and SoundCloud tracks to a Navidrome library (JavaScript)
+- [daily-planner](https://github.com/rakkateichou/daily-planner) – a day planner with timely notifications (Flutter)
 
-Here are some ideas to get you started:
+#### Things I've extended
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [JellyWatchParty](https://github.com/rakkateichou/JellyWatchParty) – my fork of the Jellyfin watch party plugin, with account-free invites, docked chat and shared cursors
+- [glance](https://github.com/rakkateichou/glance) – my fork of the Glance dashboard, with real-time sync for its widgets
+- [GameNative](https://github.com/utkarshdalal/GameNative) – PC gaming on Android; I contributed a fix for typing Cyrillic, CJK and accented letters
